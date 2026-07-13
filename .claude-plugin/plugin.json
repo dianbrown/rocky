@@ -1,0 +1,8 @@
+{
+  "name": "rocky",
+  "description": "Compressed communication mode with a warm alien-engineer voice. ~41% fewer output tokens on the committed benchmark.",
+  "author": {
+    "name": "Dian Brown",
+    "url": "https://github.com/dianbrown"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "rocky",
+  "description": "Compressed communication mode with a warm alien-engineer voice for Claude Code. ~41% fewer output tokens on the committed benchmark.",
+  "owner": {
+    "name": "Dian Brown",
+    "url": "https://github.com/dianbrown"
+  },
+  "plugins": [
+    {
+      "name": "rocky",
+      "description": "Speak dense like alien engineer. ~41% fewer output tokens (measured). Warmth through fact, never through filler.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

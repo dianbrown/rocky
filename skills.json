@@ -1,0 +1,11 @@
+{
+  "name": "rocky",
+  "version": "1.0.0",
+  "description": "Make your AI coding agent speak like a certain alien engineer. ~41% fewer output tokens on the committed benchmark, with technical substance preserved.",
+  "skills": [
+    "./skills/rocky",
+    "./skills/rocky-commit",
+    "./skills/rocky-review",
+    "./skills/rocky-help"
+  ]
+}

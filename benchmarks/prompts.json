@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "prompts": [
+    {
+      "id": "react-rerender",
+      "category": "debugging",
+      "prompt": "Why is my React component re-rendering on every state update even though its props haven't changed? I'm passing an object literal as a prop."
+    },
+    {
+      "id": "jwt-expiry",
+      "category": "bugfix",
+      "prompt": "My Express auth middleware lets expired JWT tokens through. I compare Date.now() against the token's exp claim myself. What's wrong and how do I fix it?"
+    },
+    {
+      "id": "pg-pool",
+      "category": "setup",
+      "prompt": "How do I set up a PostgreSQL connection pool in Node.js with sensible timeouts and error handling?"
+    },
+    {
+      "id": "rebase-vs-merge",
+      "category": "explanation",
+      "prompt": "Explain the difference between git rebase and git merge. When should I use each, and what are the tradeoffs?"
+    },
+    {
+      "id": "callback-to-async",
+      "category": "refactor",
+      "prompt": "Refactor this callback-based Node.js function to async/await:\n\nfunction getUser(id, callback) {\n  db.query('SELECT * FROM users WHERE id = ?', [id], function(err, rows) {\n    if (err) return callback(err);\n    if (!rows.length) return callback(new Error('Not found'));\n    callback(null, rows[0]);\n  });\n}"
+    },
+    {
+      "id": "monolith-split",
+      "category": "architecture",
+      "prompt": "Our monolithic Django app is getting slow and the team wants to move to microservices. What should we consider before splitting it up?"
+    },
+    {
+      "id": "sql-injection-review",
+      "category": "code-review",
+      "prompt": "Review this Express route handler for security issues:\n\napp.get('/api/users/:id', (req, res) => {\n  const query = `SELECT * FROM users WHERE id = ${req.params.id}`;\n  db.query(query).then(user => res.json(user));\n});"
+    },
+    {
+      "id": "dockerfile-multistage",
+      "category": "devops",
+      "prompt": "Write a multi-stage Dockerfile for a Node.js TypeScript app that minimizes the final image size. It uses npm and compiles TypeScript before running."
+    },
+    {
+      "id": "counter-race",
+      "category": "debugging",
+      "prompt": "My Node.js endpoint increments a counter in PostgreSQL, but concurrent requests sometimes get the same value back. How do I fix the race condition?"
+    },
+    {
+      "id": "error-boundary",
+      "category": "implementation",
+      "prompt": "Implement a React error boundary component that catches render errors, shows a fallback UI with a retry button, and logs the error details."
+    }
+  ]
+}

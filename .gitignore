@@ -1,0 +1,11 @@
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# secrets
+.env.local
+.env
+
+# local agent config
+.claude/

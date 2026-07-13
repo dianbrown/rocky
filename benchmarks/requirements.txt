@@ -1,0 +1,3 @@
+# measure.py (offline) needs only tiktoken; run.py (live) also needs anthropic
+tiktoken>=0.7
+anthropic>=0.40
